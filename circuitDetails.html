@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>F1 VisionX - Circuit Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg">
+      F1 VisionX
+    </div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/drivers.html">Drivers</a>
+      <a href="/Teams.html">Teams</a>
+      <a href="/circuit.html">Circuits</a>
+      <a href="/compare.html">Compare</a>
+              <a href="/predictions.html">Prediction</a>
+                  <a href="/history.html">History</a>
+
+
+    </div>
+  </div>
+</header>
+
+<!-- Circuit Container -->
+<div class="profile-container"> <!-- same wrapper class as team/driver pages -->
+
+  <!-- Circuit Top -->
+  <div class="profile-top">
+    <a id="prevCircuit" class="nav-arrow left-arrow">&lt;</a>
+    <img id="circuitImage" class="profile-img" alt="Circuit Image">
+    <a id="nextCircuit" class="nav-arrow right-arrow">&gt;</a>
+    <h1 id="circuitName"></h1>
+  </div>
+
+  <!-- Circuit Info -->
+  <div class="profile-info">
+    <p><b>Location:</b> <span id="circuitLocation"></span></p>
+    <p><b>Country:</b> <span id="circuitCountry"></span></p>
+    <p><b>First GP:</b> <span id="circuitFirstGP"></span></p>
+    <p><b>Length:</b> <span id="circuitLength"></span></p>
+    <p><b>Laps:</b> <span id="circuitLaps"></span></p>
+    <p><b>Lap Record:</b> <span id="circuitLapRecord"></span></p>
+  </div>
+
+  <!-- About -->
+  <h2 class="section-title">Circuit Details</h2>
+  <div class="about-box">
+    <h3>History</h3>
+    <p id="circuitHistory"></p>
+  </div>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-content">
+    <h3>© F1 VisionX</h3>
+    <p>Formula 1 Drivers, Teams & Circuits Information</p>
+    <p>Data provided for educational purposes</p>
+  </div>
+</footer>
+
+<script src="circuit.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,161 @@
+{
+  "albon": {
+    "driverId": "albon",
+    "driverName": "Alexander Albon",
+    "nationality": "Thai",
+    "dateofbirth": "1996-03-23",
+    "permanentnumber": "23"
+  },
+  "alonso": {
+    "driverId": "alonso",
+    "driverName": "Fernando Alonso",
+    "nationality": "Spanish",
+    "dateofbirth": "1981-07-29",
+    "permanentnumber": "14"
+  },
+  "antonelli": {
+    "driverId": "antonelli",
+    "driverName": "Andrea Kimi Antonelli",
+    "nationality": "Italian",
+    "dateofbirth": "2006-08-25",
+    "permanentnumber": "12"
+  },
+  "bearman": {
+    "driverId": "bearman",
+    "driverName": "Oliver Bearman",
+    "nationality": "British",
+    "dateofbirth": "2005-05-08",
+    "permanentnumber": "87"
+  },
+  "bortoleto": {
+    "driverId": "bortoleto",
+    "driverName": "Gabriel Bortoleto",
+    "nationality": "Brazilian",
+    "dateofbirth": "2004-10-14",
+    "permanentnumber": "5"
+  },
+  "bottas": {
+    "driverId": "bottas",
+    "driverName": "Valtteri Bottas",
+    "nationality": "Finnish",
+    "dateofbirth": "1989-08-28",
+    "permanentnumber": "77"
+  },
+  "colapinto": {
+    "driverId": "colapinto",
+    "driverName": "Franco Colapinto",
+    "nationality": "Argentine",
+    "dateofbirth": "2003-05-27",
+    "permanentnumber": "43"
+  },
+  "jak_crawford": {
+    "driverId": "jak_crawford",
+    "driverName": "Jak Crawford",
+    "permanentnumber": null
+  },
+  "gasly": {
+    "driverId": "gasly",
+    "driverName": "Pierre Gasly",
+    "nationality": "French",
+    "dateofbirth": "1996-02-07",
+    "permanentnumber": "10"
+  },
+  "hadjar": {
+    "driverId": "hadjar",
+    "driverName": "Isack Hadjar",
+    "nationality": "French",
+    "dateofbirth": "2004-09-28",
+    "permanentnumber": "6"
+  },
+  "hamilton": {
+    "driverId": "hamilton",
+    "driverName": "Lewis Hamilton",
+    "nationality": "British",
+    "dateofbirth": "1985-01-07",
+    "permanentnumber": "44"
+  },
+  "hulkenberg": {
+    "driverId": "hulkenberg",
+    "driverName": "Nico Hülkenberg",
+    "nationality": "German",
+    "dateofbirth": "1987-08-19",
+    "permanentnumber": "27"
+  },
+  "lawson": {
+    "driverId": "lawson",
+    "driverName": "Liam Lawson",
+    "nationality": "New Zealander",
+    "dateofbirth": "2002-02-11",
+    "permanentnumber": "30"
+  },
+  "leclerc": {
+    "driverId": "leclerc",
+    "driverName": "Charles Leclerc",
+    "nationality": "Monegasque",
+    "dateofbirth": "1997-10-16",
+    "permanentnumber": "16"
+  },
+  "arvid_lindblad": {
+    "driverId": "arvid_lindblad",
+    "driverName": "Arvid Lindblad",
+    "nationality": "British",
+    "dateofbirth": "2007-08-08",
+    "permanentnumber": "41"
+  },
+  "norris": {
+    "driverId": "norris",
+    "driverName": "Lando Norris",
+    "nationality": "British",
+    "dateofbirth": "1999-11-13",
+    "permanentnumber": "1"
+  },
+  "ocon": {
+    "driverId": "ocon",
+    "driverName": "Esteban Ocon",
+    "nationality": "French",
+    "dateofbirth": "1996-09-17",
+    "permanentnumber": "31"
+  },
+  "piastri": {
+    "driverId": "piastri",
+    "driverName": "Oscar Piastri",
+    "nationality": "Australian",
+    "dateofbirth": "2001-04-06",
+    "permanentnumber": "81"
+  },
+  "perez": {
+    "driverId": "perez",
+    "driverName": "Sergio Pérez",
+    "nationality": "Mexican",
+    "dateofbirth": "1990-01-26",
+    "permanentnumber": "11"
+  },
+  "russell": {
+    "driverId": "russell",
+    "driverName": "George Russell",
+    "nationality": "British",
+    "dateofbirth": "1998-02-15",
+    "permanentnumber": "63"
+  },
+  "sainz": {
+    "driverId": "sainz",
+    "driverName": "Carlos Sainz",
+    "nationality": "Spanish",
+    "dateofbirth": "1994-09-01",
+    "permanentnumber": "55"
+  },
+  "stroll": {
+    "driverId": "stroll",
+    "driverName": "Lance Stroll",
+    "nationality": "Canadian",
+    "dateofbirth": "1998-10-29",
+    "permanentnumber": "18"
+  },
+  "max_verstappen": {
+    "driverId": "max_verstappen",
+    "driverName": "Max Verstappen",
+    "nationality": "Dutch",
+    "dateofbirth": "1997-09-30",
+    "permanentnumber": "3"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "ferrari": {
+    "teamName": "Ferrari",
+    "teamBase": "Maranello, Italy",
+    "teamFounded": "1929",
+    "teamPrincipal": "Frédéric Vasseur",
+    "teamEngine": "Ferrari",
+    "teamDrivers": [
+      "Charles Leclerc",
+      "Lewis Hamilton",
+      null
+    ]
+ },
+  "mercedes": {
+    "teamName": "Mercedes",
+    "teamBase": "Brackley, United Kingdom",
+    "teamFounded": "2010",
+    "teamPrincipal": "Toto Wolff",
+    "teamEngine": "Mercedes",
+    "teamDrivers": [
+      "George Russell",
+      "Andrea Kimi Antonelli",
+      null
+    ]
+  },
+  "aston_martin": {
+    "teamName": "Aston Martin",
+    "teamBase": "Silverstone, United Kingdom",
+    "teamFounded": "2021",
+    "teamPrincipal": "Adrian Newey",
+    "teamEngine": "Honda",
+    "teamDrivers": [
+      "Lance Stroll",
+      "Fernando Alonso",
+      null
+    ]
+  },
+  "mclaren": {
+    "teamName": "McLaren",
+    "teamBase": "Woking, United Kingdom",
+    "teamFounded": "1963",
+    "teamPrincipal": "Andrea Stella",
+    "teamEngine": "Mercedes",
+    "teamDrivers": [
+      "Lando Norris",
+      "Oscar Piastri",
+      null
+    ]
+  },
+  "williams": {
+    "teamName": "Williams",
+    "teamBase": "Grove, United Kingdom",
+    "teamFounded": "1977",
+    "teamPrincipal": "James Vowles",
+    "teamEngine": "Mercedes",
+    "teamDrivers": [
+      "Alexander Albon",
+      "Carlos Sainz",
+      null
+    ]
+  },
+  "red_bull": {
+    "teamName": "Red Bull",
+    "teamBase": "Milton Keynes, United Kingdom",
+    "teamFounded": "2005",
+    "teamPrincipal": "Laurent Mekies",
+    "teamEngine": "Red Bull–Ford Powertrains",
+    "teamDrivers": [
+      "Max Verstappen",
+      "isack hadjar",
+      null
+    ]
+  },
+  "audi": {
+    "teamName": "Audi",
+    "teamBase": "Hinwil, Switzerland / Neuburg, Germany",
+    "teamFounded": "2026",
+    "teamPrincipal": "Mattia Binotto (Interim)",
+    "teamEngine": "Audi",
+    "teamDrivers": [
+      "Nico Hülkenberg",
+      "Gabriel Bortoleto",
+      null
+    ]
+  },
+    "alpine": {
+    "teamName": "Alpine",
+    "teamBase": "Enstone, United Kingdom",
+    "teamFounded": "1985",
+    "teamPrincipal": "Flavio Briatore",
+    "teamEngine": "Mercedes",
+    "teamDrivers": [
+      "Pierre Gasly",
+      "Franco Colapinto",
+      null
+    ]
+  },
+      "haas": {
+    "teamName": "Haas",
+    "teamBase": "Kannapolis, USA / Banbury, UK",
+    "teamFounded": "2016",
+    "teamPrincipal": "Ayao Komatsu",
+    "teamEngine": "Ferrari",
+    "teamDrivers": [
+      "Esteban Ocon",
+      "Oliver Bearman",
+      null
+    ]
+  },
+    "rb": {
+    "teamName": "Racing Bulls",
+    "teamBase": " Faenza, Italy",
+    "teamFounded": "2024",
+    "teamPrincipal": "Alan Permane",
+    "teamEngine": "Red Bull–Ford Powertrains",
+    "teamDrivers": [
+      "Liam Lawson",
+      "Arvid Lindblad",
+      null
+    ]
+  },
+      "cadillac": {
+    "teamName": "Cadillac",
+    "teamBase": " Fishers, Indiana / Silverstone, UK",
+    "teamFounded": "2026",
+    "teamPrincipal": "Graeme Lowdon",
+    "teamEngine": "Ferrari (customer, until GM PU in 2029)",
+    "teamDrivers": [
+      "Sergio Pérez",
+      "Valtteri Bottas",
+      null
+    ]
+  }
+}

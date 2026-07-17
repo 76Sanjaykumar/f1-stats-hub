@@ -1,0 +1,252 @@
+{
+  "albert_park": {
+    "circuitName": "Albert Park Circuit",
+    "country": "Australia",
+    "location": "Melbourne",
+    "firstGP": 1996,
+    "length": "5.278 km",
+    "laps": 58,
+    "lapRecord": "1:20.260 (Charles Leclerc, 2023)",
+    "history": "Albert Park has hosted the Australian Grand Prix since 1996, known for its semi-street layout around Melbourne's lake."
+  },
+  "algarve": {
+    "circuitName": "Algarve International Circuit",
+    "country": "Portugal",
+    "location": "Portimão",
+    "firstGP": 2020,
+    "length": "4.653 km",
+    "laps": 66,
+    "lapRecord": "1:18.750 (Lewis Hamilton, 2020)",
+    "history": "The Algarve circuit joined F1 during the pandemic calendar, famous for its undulating layout."
+  },
+  "hermanos_rodriguez": {
+    "circuitName": "Autódromo Hermanos Rodríguez",
+    "country": "Mexico",
+    "location": "Mexico City",
+    "firstGP": 1963,
+    "length": "4.304 km",
+    "laps": 71,
+    "lapRecord": "1:17.774 (Valtteri Bottas, 2021)",
+    "history": "Located at high altitude, this circuit challenges engines and drivers with thin air and passionate fans."
+  },
+  "imola": {
+    "circuitName": "Autodromo Internazionale Enzo e Dino Ferrari",
+    "country": "Italy",
+    "location": "Imola",
+    "firstGP": 1980,
+    "length": "4.909 km",
+    "laps": 63,
+    "lapRecord": "1:15.484 (Lewis Hamilton, 2020)",
+    "history": "Imola is steeped in history, remembered for its technical layout and tragic events in 1994."
+  },
+  "interlagos": {
+    "circuitName": "Autódromo José Carlos Pace",
+    "country": "Brazil",
+    "location": "São Paulo",
+    "firstGP": 1973,
+    "length": "4.309 km",
+    "laps": 71,
+    "lapRecord": "1:10.540 (Valtteri Bottas, 2018)",
+    "history": "Interlagos is a fan favorite, hosting dramatic title deciders and unpredictable weather."
+  },
+  "monza": {
+    "circuitName": "Autodromo Nazionale di Monza",
+    "country": "Italy",
+    "location": "Monza",
+    "firstGP": 1950,
+    "length": "5.793 km",
+    "laps": 53,
+    "lapRecord": "1:21.046 (Rubens Barrichello, 2004)",
+    "history": "Known as the Temple of Speed, Monza is one of F1’s most iconic venues."
+  },
+  "bahrain": {
+    "circuitName": "Bahrain International Circuit",
+    "country": "Bahrain",
+    "location": "Sakhir",
+    "firstGP": 2004,
+    "length": "5.412 km",
+    "laps": 57,
+    "lapRecord": "1:31.447 (Pedro de la Rosa, 2005)",
+    "history": "Bahrain was the first Middle Eastern F1 race, famous for night racing under lights."
+  },
+  "baku": {
+    "circuitName": "Baku City Circuit",
+    "country": "Azerbaijan",
+    "location": "Baku",
+    "firstGP": 2016,
+    "length": "6.003 km",
+    "laps": 51,
+    "lapRecord": "1:43.009 (Charles Leclerc, 2019)",
+    "history": "Baku combines tight corners with the longest straight in F1, producing chaotic races."
+  },
+  "barcelona": {
+    "circuitName": "Circuit de Barcelona-Catalunya",
+    "country": "Spain",
+    "location": "Montmeló",
+    "firstGP": 1991,
+    "length": "4.657 km",
+    "laps": 66,
+    "lapRecord": "1:18.149 (Max Verstappen, 2023)",
+    "history": "Barcelona is a testing favorite, known for its balanced layout."
+  },
+  "monaco": {
+    "circuitName": "Circuit de Monaco",
+    "country": "Monaco",
+    "location": "Monte Carlo",
+    "firstGP": 1950,
+    "length": "3.337 km",
+    "laps": 78,
+    "lapRecord": "1:12.909 (Lewis Hamilton, 2021)",
+    "history": "The most glamorous race, Monaco is a tight street circuit where qualifying is crucial."
+  },
+  "spa": {
+    "circuitName": "Circuit de Spa-Francorchamps",
+    "country": "Belgium",
+    "location": "Stavelot",
+    "firstGP": 1950,
+    "length": "7.004 km",
+    "laps": 44,
+    "lapRecord": "1:46.286 (Valtteri Bottas, 2018)",
+    "history": "Spa is legendary for Eau Rouge and unpredictable weather."
+  },
+  "gilles_villeneuve": {
+    "circuitName": "Circuit Gilles-Villeneuve",
+    "country": "Canada",
+    "location": "Montreal",
+    "firstGP": 1978,
+    "length": "4.361 km",
+    "laps": 70,
+    "lapRecord": "1:13.078 (Valtteri Bottas, 2019)",
+    "history": "Named after Canadian legend Gilles Villeneuve, famous for the Wall of Champions."
+  },
+  "cota": {
+    "circuitName": "Circuit of The Americas",
+    "country": "USA",
+    "location": "Austin, Texas",
+    "firstGP": 2012,
+    "length": "5.513 km",
+    "laps": 56,
+    "lapRecord": "1:36.169 (Charles Leclerc, 2019)",
+    "history": "COTA is a modern circuit with iconic uphill Turn 1."
+  },
+  "zandvoort": {
+    "circuitName": "Circuit Zandvoort",
+    "country": "Netherlands",
+    "location": "Zandvoort",
+    "firstGP": 1952,
+    "length": "4.259 km",
+    "laps": 72,
+    "lapRecord": "1:11.097 (Lewis Hamilton, 2021)",
+    "history": "Recently returned to F1, Zandvoort is famous for its banked corners."
+  },
+  "hungaroring": {
+    "circuitName": "Hungaroring",
+    "country": "Hungary",
+    "location": "Mogyoród",
+    "firstGP": 1986,
+    "length": "4.381 km",
+    "laps": 70,
+    "lapRecord": "1:16.627 (Lewis Hamilton, 2020)",
+    "history": "Hungaroring is tight and twisty, often compared to Monaco without walls."
+  },
+  "jeddah": {
+    "circuitName": "Jeddah Corniche Circuit",
+    "country": "Saudi Arabia",
+    "location": "Jeddah",
+    "firstGP": 2021,
+    "length": "6.174 km",
+    "laps": 50,
+    "lapRecord": "1:30.734 (Lewis Hamilton, 2021)",
+    "history": "Jeddah is a high-speed street circuit with flowing corners."
+  },
+  "las_vegas": {
+    "circuitName": "Las Vegas Strip Circuit",
+    "country": "USA",
+    "location": "Las Vegas",
+    "firstGP": 2023,
+    "length": "6.201 km",
+    "laps": 50,
+    "lapRecord": "1:34.000 (Charles Leclerc, 2023)",
+    "history": "Las Vegas brings F1 back to Nevada with a spectacular night race."
+  },
+  "lusail": {
+    "circuitName": "Lusail International Circuit",
+    "country": "Qatar",
+    "location": "Lusail",
+    "firstGP": 2021,
+    "length": "5.419 km",
+    "laps": 57,
+    "lapRecord": "1:24.319 (Max Verstappen, 2023)",
+    "history": "Lusail is a modern venue, also used for MotoGP."
+  },
+  "singapore": {
+    "circuitName": "Marina Bay Street Circuit",
+    "country": "Singapore",
+    "location": "Singapore",
+    "firstGP": 2008,
+    "length": "4.940 km",
+    "laps": 61,
+    "lapRecord": "1:41.905 (Kevin Magnussen, 2018)",
+        "history": "Singapore hosted F1’s first night race in 2008. The Marina Bay circuit is famous for its stunning skyline backdrop and physically demanding layout."
+  },
+  "miami": {
+    "circuitName": "Miami International Autodrome",
+    "country": "USA",
+    "location": "Miami, Florida",
+    "firstGP": 2022,
+    "length": "5.412 km",
+    "laps": 57,
+    "lapRecord": "1:29.708 (Max Verstappen, 2023)",
+    "history": "Built around the Hard Rock Stadium, Miami’s track blends fast straights with technical sections."
+  },
+  "red_bull_ring": {
+    "circuitName": "Red Bull Ring",
+    "country": "Austria",
+    "location": "Spielberg",
+    "firstGP": 1970,
+    "length": "4.318 km",
+    "laps": 71,
+    "lapRecord": "1:05.619 (Carlos Sainz, 2020)",
+    "history": "Nestled in the Styrian hills, the Red Bull Ring is short but fast, often producing close racing."
+  },
+  "shanghai": {
+    "circuitName": "Shanghai International Circuit",
+    "country": "China",
+    "location": "Shanghai",
+    "firstGP": 2004,
+    "length": "5.451 km",
+    "laps": 56,
+    "lapRecord": "1:32.238 (Michael Schumacher, 2004)",
+    "history": "Shanghai features a unique snail-shaped first corner and long straights, testing car balance."
+  },
+  "silverstone": {
+    "circuitName": "Silverstone Circuit",
+    "country": "United Kingdom",
+    "location": "Silverstone",
+    "firstGP": 1950,
+    "length": "5.891 km",
+    "laps": 52,
+    "lapRecord": "1:27.097 (Max Verstappen, 2020)",
+    "history": "The birthplace of Formula 1, Silverstone is renowned for high-speed corners like Copse and Maggots-Becketts."
+  },
+  "suzuka": {
+    "circuitName": "Suzuka International Racing Course",
+    "country": "Japan",
+    "location": "Suzuka",
+    "firstGP": 1987,
+    "length": "5.807 km",
+    "laps": 53,
+    "lapRecord": "1:30.983 (Lewis Hamilton, 2019)",
+    "history": "Suzuka is unique with its figure-eight layout and is a favorite among drivers for its technical challenge."
+  },
+  "yas_marina": {
+    "circuitName": "Yas Marina Circuit",
+    "country": "United Arab Emirates",
+    "location": "Abu Dhabi",
+    "firstGP": 2009,
+    "length": "5.281 km",
+    "laps": 58,
+    "lapRecord": "1:26.103 (Max Verstappen, 2021)",
+    "history": "Yas Marina hosts the season finale, famous for twilight racing and its modern facilities."
+  }
+}

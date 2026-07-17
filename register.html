@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Register</h2>
+
+    <div class="input-group">
+        <input type="text" id="userid" placeholder="User ID" required>
+    </div>
+
+    <div class="input-group">
+        <input type="email" id="email" placeholder="Email" required>
+    </div>
+
+    <div class="input-group">
+        <input type="password" id="password" placeholder="Password" required>
+        <span class="toggle-password" onclick="togglePassword()">👁</span>
+    </div>
+
+    <button onclick="register()">Register</button>
+
+    <p>Already have an account? 
+        <a href="login.html">Login</a>
+    </p>
+</div>
+
+<script>
+function togglePassword() {
+    var pass = document.getElementById("password");
+    pass.type = pass.type === "password" ? "text" : "password";
+}
+
+function register() {
+    var userid = document.getElementById("userid").value;
+    var email = document.getElementById("email").value;
+    var password = document.getElementById("password").value;
+
+    if(userid === "" || email === "" || password === "") {
+        alert("Please fill all fields");
+        return;
+    }
+
+    localStorage.setItem("userid", userid);
+    localStorage.setItem("email", email);
+    localStorage.setItem("password", password);
+
+    alert("Registered Successfully!");
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>
+

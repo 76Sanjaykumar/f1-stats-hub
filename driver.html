@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Driver Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg">
+            F1 VisionX
+        </div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/drivers.html">Drivers</a>
+            <a href="/teams.html">Teams</a>
+            <a href="/circuit.html">Circuits</a>
+            <a href="/compare.html">Compare</a>
+            <a href="/predictions.html">Prediction</a>
+            <a href="/history.html">History</a>
+
+        </div>
+    </div>
+</header>
+
+<div class="driver-container2">
+
+    <!-- Profile Section -->
+    <div class="driver-top">
+        <a id="prevDriver" class="nav-arrow left-arrow">&lt;</a>
+        <img id="image" class="driver-img">
+        <a id="nextDriver" class="nav-arrow right-arrow">&gt;</a>
+        <h1 id="name"></h1>
+    </div>
+
+    <div class="driver-info">
+        <div>
+            <p><b>Nationality:</b> <span id="nationality"></span></p>
+            <p><b>DOB:</b> <span id="dob"></span></p>
+        </div>
+
+        <div>
+            <p><b>Team:</b> <span id="team"></span></p>
+            <p><b>Birth Place:</b> <span id="birth"></span></p>
+        </div>
+
+        <div>
+            <p><b>Driver No:</b> <span id="number"></span></p>
+        </div>
+    </div>
+
+    <!-- Career Statistics -->
+    <h2 class="section-title">Career Statistics</h2>
+    <div class="season-box">
+        <div class="season-grid">
+            <div class="season-item"><span>Grand Prix Races</span><h3 id="gpRaces"></h3></div>
+            <div class="season-item"><span>Grand Prix Wins</span><h3 id="gpWins"></h3></div>
+            <div class="season-item"><span>Grand Prix Podiums</span><h3 id="gpPodiums"></h3></div>
+            <div class="season-item"><span>Grand Prix Poles</span><h3 id="gpPoles"></h3></div>
+            <div class="season-item"><span>Top 10s</span><h3 id="top10"></h3></div>
+            <div class="season-item"><span>Fastest Laps</span><h3 id="fastest"></h3></div>
+            <div class="season-item"><span>DNFs</span><h3 id="dnf"></h3></div>
+
+        <!-- New Sprint Wins -->
+             <div class="season-item"><span>Sprint Wins</span><h3 id="careerSprintWins"></h3>
+             </div>
+             <!-- New Sprint Stats -->
+        <div class="season-item"><span>Sprint Podiums</span><h3 id="careerSprintPodiums"></h3></div>
+        <div class="season-item"><span>Sprint Points</span><h3 id="careerSprintPoints"></h3></div>
+    
+        </div>
+    </div>
+
+<!-- Current Season Statistics -->
+<h2 class="section-title">2026 Season Statistics</h2>
+<div class="season-box">
+    <div class="season-grid">
+        <div class="season-item"><span>Grand Prix Races</span><h3 id="seasonRaces"></h3></div>
+        <div class="season-item"><span>Grand Prix Wins</span><h3 id="seasonWins"></h3></div>
+        <div class="season-item"><span>Grand Prix Podiums</span><h3 id="seasonPodiums"></h3></div>
+        <div class="season-item"><span>Grand Prix Poles</span><h3 id="seasonPoles"></h3></div>
+        <div class="season-item"><span>Top 10s</span><h3 id="seasonTop10"></h3></div>
+        <div class="season-item"><span>Fastest Laps</span><h3 id="seasonFastest"></h3></div>
+        <div class="season-item"><span>DNFs</span><h3 id="seasonDnf"></h3></div>
+        <div class="season-item"><span>Season Points</span><h3 id="seasonPoints"></h3></div>
+
+        <!-- Sprint stats -->
+        <div class="season-item"><span>Sprint Races</span><h3 id="seasonSprintRaces"></h3></div>
+        <div class="season-item"><span>Sprint Points</span><h3 id="seasonSprintPoints"></h3></div>
+        <div class="season-item"><span>Sprint Wins</span><h3 id="seasonSprintWins"></h3></div>
+        <div class="season-item"><span>Sprint Podiums</span><h3 id="seasonSprintPodiums"></h3></div>
+    </div>
+</div>
+
+    <!-- Career Highlights -->
+    <h2 class="section-title">Career Highlights</h2>
+    <div class="chart-box chart-flex">
+        <div class="chart-text">
+            <p><b>Championships:</b> <span id="championships"></span></p>
+            <p><b>Wins:</b> <span id="wins"></span></p>
+            <p><b>Debut:</b> <span id="debut"></span></p>
+        </div>
+        <div class="chart-canvas">
+            <canvas id="careerChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Performance Stats -->
+    <h2 class="section-title">Performance Stats</h2>
+    <div class="chart-box chart-flex">
+        <div class="chart-text">
+            <p><b>Podiums:</b> <span id="podiums"></span></p>
+            <p><b>Poles:</b> <span id="poles"></span></p>
+            <p><b>Fastest Laps:</b> <span id="fastestLaps"></span></p>
+        </div>
+        <div class="chart-canvas">
+            <canvas id="statsChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Extra Data -->
+    <h2 class="section-title">Career Points</h2>
+<div class="chart-box chart-flex">
+  <div class="chart-canvas">
+    <canvas id="pointsChart"></canvas>
+  </div>
+  <div class="chart-text" id="pointsNumbers"></div>
+</div>
+
+<h2 class="section-title">Wins & Sprint Race Stats</h2>
+<div class="chart-box" style="display:flex; gap:20px;">
+    <canvas id="winPieChart"></canvas>
+    <canvas id="sprintBarChart"></canvas>
+</div>
+
+    <!-- About -->
+     <h2 class="section-title">Drivers Details</h2>
+<div class="about-box">
+    <h2>Driver Information</h2>
+    <p id="about"></p>
+
+    <h3>Profile</h3>
+    <p id="driverProfile"></p>
+
+    <h3>Debut</h3>
+    <p id="driverDebut"></p>
+
+    <h3>Teams Driven For</h3>
+    <p id="driverTeams"></p>
+
+    <h3>Teammates</h3>
+    <p id="driverTeammates"></p>
+
+    <h3>Career Achievements</h3>
+    <p id="driverAchievements"></p>
+
+    <h3>Records</h3>
+    <p id="driverRecords"></p>
+
+    <h3>Current Team (2026)</h3>
+    <p id="driverCurrentTeam"></p>
+</div>
+
+
+</div>
+
+<footer class="footer">
+    <h3>© F1 VisionX</h3>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="driver.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,222 @@
+{
+  "russell": {
+    "starts": 2,
+    "wins": 1,
+    "podiums": 2,
+    "poles": 1,
+    "top10": 2,
+    "fastest": 2,
+    "dnf": 0,
+    "points": 43
+  },
+  "antonelli": {
+    "starts": 2,
+    "wins": 1,
+    "podiums": 2,
+    "poles": 1,
+    "top10": 2,
+    "fastest": 2,
+    "dnf": 0,
+    "points": 43
+  },
+  "leclerc": {
+    "starts": 2,
+    "wins": 0,
+    "podiums": 1,
+    "poles": 0,
+    "top10": 2,
+    "fastest": 2,
+    "dnf": 0,
+    "points": 27
+  },
+  "hamilton": {
+    "starts": 2,
+    "wins": 0,
+    "podiums": 1,
+    "poles": 0,
+    "top10": 2,
+    "fastest": 2,
+    "dnf": 0,
+    "points": 27
+  },
+  "norris": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 1,
+    "fastest": 1,
+    "dnf": 0,
+    "points": 10
+  },
+  "max_verstappen": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 1,
+    "fastest": 1,
+    "dnf": 0,
+    "points": 8
+  },
+  "bearman": {
+    "starts": 2,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 2,
+    "fastest": 2,
+    "dnf": 1,
+    "points": 16
+  },
+  "arvid_lindblad": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 1,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 4
+  },
+  "bortoleto": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 1,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 2
+  },
+  "gasly": {
+    "starts": 2,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 2,
+    "fastest": 2,
+    "dnf": 1,
+    "points": 9
+  },
+  "ocon": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "albon": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "lawson": {
+    "starts": 2,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 1,
+    "fastest": 2,
+    "dnf": 1,
+    "points": 6
+  },
+  "colapinto": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "sainz": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "perez": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "stroll": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "alonso": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "bottas": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 1,
+    "dnf": 1,
+    "points": 0
+  },
+  "hadjar": {
+    "starts": 2,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 1,
+    "fastest": 2,
+    "dnf": 1,
+    "points": 4
+  },
+  "piastri": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 0,
+    "dnf": 1,
+    "points": 0
+  },
+  "hulkenberg": {
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "top10": 0,
+    "fastest": 0,
+    "dnf": 1,
+    "points": 0
+  }
+}

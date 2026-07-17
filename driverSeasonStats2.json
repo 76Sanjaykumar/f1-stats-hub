@@ -1,0 +1,266 @@
+{
+  "russell": {
+    "2026": {
+      "starts": 2,
+      "wins": 1,
+      "podiums": 2,
+      "poles": 1,
+      "top10": 2,
+      "fastest": 2,
+      "dnf": 0,
+      "points": 43
+    }
+  },
+  "antonelli": {
+    "2026": {
+      "starts": 2,
+      "wins": 1,
+      "podiums": 2,
+      "poles": 1,
+      "top10": 2,
+      "fastest": 2,
+      "dnf": 0,
+      "points": 43
+    }
+  },
+  "leclerc": {
+    "2026": {
+      "starts": 2,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "top10": 2,
+      "fastest": 2,
+      "dnf": 0,
+      "points": 27
+    }
+  },
+  "hamilton": {
+    "2026": {
+      "starts": 2,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "top10": 2,
+      "fastest": 2,
+      "dnf": 0,
+      "points": 27
+    }
+  },
+  "norris": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 1,
+      "fastest": 1,
+      "dnf": 0,
+      "points": 10
+    }
+  },
+  "max_verstappen": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 1,
+      "fastest": 1,
+      "dnf": 0,
+      "points": 8
+    }
+  },
+  "bearman": {
+    "2026": {
+      "starts": 2,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 2,
+      "fastest": 2,
+      "dnf": 1,
+      "points": 16
+    }
+  },
+  "arvid_lindblad": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 1,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 4
+    }
+  },
+  "bortoleto": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 1,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 2
+    }
+  },
+  "gasly": {
+    "2026": {
+      "starts": 2,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 2,
+      "fastest": 2,
+      "dnf": 1,
+      "points": 9
+    }
+  },
+  "ocon": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "albon": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "lawson": {
+    "2026": {
+      "starts": 2,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 1,
+      "fastest": 2,
+      "dnf": 1,
+      "points": 6
+    }
+  },
+  "colapinto": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "sainz": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "perez": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "stroll": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "alonso": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "bottas": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 1,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "hadjar": {
+    "2026": {
+      "starts": 2,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 1,
+      "fastest": 2,
+      "dnf": 1,
+      "points": 4
+    }
+  },
+  "piastri": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 0,
+      "dnf": 1,
+      "points": 0
+    }
+  },
+  "hulkenberg": {
+    "2026": {
+      "starts": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "top10": 0,
+      "fastest": 0,
+      "dnf": 1,
+      "points": 0
+    }
+  }
+}

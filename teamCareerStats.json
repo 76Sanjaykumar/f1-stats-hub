@@ -1,0 +1,58 @@
+{
+  "ferrari": {
+    "teamRaces": 2493,
+    "teamWins": 249,
+    "teamPodiums": 1526,
+    "teamPoles": 259,
+    "teamFastest": 0,
+    "teamChampionships": 0
+  },
+  "mercedes": {
+    "teamRaces": 706,
+    "teamWins": 134,
+    "teamPodiums": 384,
+    "teamPoles": 147,
+    "teamFastest": 0,
+    "teamChampionships": 0
+  },
+  "aston_martin": {
+    "teamRaces": 244,
+    "teamWins": 0,
+    "teamPodiums": 31,
+    "teamPoles": 0,
+    "teamFastest": 0,
+    "teamChampionships": 0
+  },
+  "mclaren": {
+    "teamRaces": 1977,
+    "teamWins": 199,
+    "teamPodiums": 1078,
+    "teamPoles": 177,
+    "teamFastest": 0,
+    "teamChampionships": 0
+  },
+  "williams": {
+    "teamRaces": 1701,
+    "teamWins": 114,
+    "teamPodiums": 765,
+    "teamPoles": 128,
+    "teamFastest": 0,
+    "teamChampionships": 0
+  },
+  "red_bull": {
+    "teamRaces": 820,
+    "teamWins": 130,
+    "teamPodiums": 419,
+    "teamPoles": 111,
+    "teamFastest": 0,
+    "teamChampionships": 0
+  },
+  "audi": {
+    "teamRaces": 6,
+    "teamWins": 0,
+    "teamPodiums": 0,
+    "teamPoles": 0,
+    "teamFastest": 0,
+    "teamChampionships": 0
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Login</h2>
+
+    <div class="input-group">
+        <input type="text" id="userid" placeholder="User ID" required>
+    </div>
+
+    <div class="input-group">
+        <input type="password" id="password" placeholder="Password" required>
+        <span class="toggle-password" onclick="togglePassword()">👁</span>
+    </div>
+
+    <button onclick="login()">Login</button>
+
+    <p>Don't have an account? 
+        <a href="register.html">Register</a>
+    </p>
+</div>
+
+<script>
+function togglePassword() {
+    var pass = document.getElementById("password");
+    pass.type = pass.type === "password" ? "text" : "password";
+}
+
+function login() {
+    var userid = document.getElementById("userid").value;
+    var password = document.getElementById("password").value;
+
+    var storedUser = localStorage.getItem("userid");
+    var storedPass = localStorage.getItem("password");
+
+    if(userid === storedUser && password === storedPass) {
+        alert("Login Successful!");
+        window.location.href = "index.html"; // your home page
+    } else {
+        alert("Invalid User ID or Password");
+    }
+}
+</script>
+
+</body>
+</html>
+
+

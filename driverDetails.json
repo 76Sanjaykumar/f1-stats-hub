@@ -1,0 +1,200 @@
+{
+  "hamilton": {
+    "profile": "Lewis Carl Davidson Hamilton was born on 7 January 1985 in Stevenage, England. He rose through karting and junior categories, quickly becoming one of Britain’s brightest racing talents.",
+    "debut": "Hamilton made his Formula 1 debut at the 2007 Australian Grand Prix with McLaren, finishing third in his first race.",
+    "teams": "Hamilton raced for McLaren (2007–2012), Mercedes (2013–2025), and joined Ferrari in 2026.",
+    "teammates": "His teammates have included Fernando Alonso, Jenson Button, Nico Rosberg, Valtteri Bottas, George Russell, and Charles Leclerc (2026).",
+    "careerAchievements": "Hamilton is a seven‑time world champion (2008, 2014–2020), with over 100 wins, 200+ podiums, and more than 100 pole positions.",
+    "records": "Holds the record for most wins and poles in Formula 1 history.",
+    "currentTeam": "In 2026, Hamilton races for Ferrari alongside Charles Leclerc."
+  },
+  "max_verstappen": {
+    "profile": "Max Emilian Verstappen was born on 30 September 1997 in Hasselt, Belgium, and races under the Dutch flag. He is the son of former F1 driver Jos Verstappen.",
+    "debut": "Verstappen debuted at the 2015 Australian Grand Prix with Toro Rosso at just 17 years old, becoming the youngest F1 driver.",
+    "teams": "Toro Rosso (2015–2016), Red Bull Racing (2016–present).",
+    "teammates": "Carlos Sainz Jr., Daniel Ricciardo, Pierre Gasly, Alexander Albon, Sergio Pérez.",
+    "careerAchievements": "Verstappen is a four‑time world champion (2021–2024), with 50+ wins, 100+ podiums, and 30+ poles.",
+    "records": "Youngest driver to score points (17 years), youngest race winner (18 years, 2016 Spanish GP).",
+    "currentTeam": "In 2026, Verstappen races for Red Bull Racing alongside Sergio Pérez."
+  },
+  "norris": {
+    "profile": "Lando Norris was born on 13 November 1999 in Bristol, England. He progressed through karting and junior series with McLaren’s support.",
+    "debut": "Norris debuted at the 2019 Australian Grand Prix with McLaren.",
+    "teams": "McLaren (2019–present).",
+    "teammates": "Carlos Sainz, Daniel Ricciardo, Oscar Piastri.",
+    "careerAchievements": "Norris has multiple podium finishes and is regarded as one of the most consistent young drivers.",
+    "records": "Known for his strong qualifying and race pace, often outperforming more experienced teammates.",
+    "currentTeam": "In 2026, Norris races for McLaren alongside Oscar Piastri."
+  },
+  "russell": {
+    "profile": "George Russell was born on 15 February 1998 in King’s Lynn, England. He rose through karting and junior categories, winning the GP3 and F2 championships.",
+    "debut": "Russell debuted at the 2019 Australian Grand Prix with Williams.",
+    "teams": "Williams (2019–2021), Mercedes (2022–2025), Aston Martin (2026–present).",
+    "teammates": "Robert Kubica, Nicholas Latifi, Lewis Hamilton, Fernando Alonso (2026).",
+    "careerAchievements": "Russell has secured race wins and podiums, establishing himself as a future champion.",
+    "records": "Known for his standout performance at the 2020 Sakhir GP when he nearly won while substituting for Hamilton.",
+    "currentTeam": "In 2026, Russell races for Aston Martin alongside Fernando Alonso."
+  },
+  "leclerc": {
+    "profile": "Charles Marc Hervé Perceval Leclerc was born on 16 October 1997 in Monte Carlo, Monaco. He grew up in the Principality and quickly rose through the ranks of karting and junior single‑seater categories, earning recognition as one of the most promising talents from a young age.",
+    "debut": "Leclerc made his Formula 1 debut at the 2018 Australian Grand Prix with Sauber. At just 20 years old, he impressed with his consistency and maturity, regularly outperforming his teammate Marcus Ericsson.",
+    "teams": "Leclerc’s career began with Sauber in 2018, before moving to Ferrari in 2019. At Ferrari, he quickly established himself as a future star, winning races in his first season and becoming the team’s lead driver.",
+    "teammates": "Leclerc has partnered with Marcus Ericsson, Sebastian Vettel, Carlos Sainz, and Lewis Hamilton (2026).",
+    "careerAchievements": "Leclerc has earned more than 20 pole positions, over 40 podium finishes, and more than 5 race wins, including victories at Monza and Spa.",
+    "records": "Youngest Ferrari winner at Monza (2019). Known as one of the best one‑lap specialists of his generation.",
+    "currentTeam": "In 2026, Leclerc races for Ferrari alongside Lewis Hamilton."
+  },
+  "alonso": {
+    "profile": "Fernando Alonso Díaz was born on 29 July 1981 in Oviedo, Spain. He is one of the most experienced and successful drivers in Formula 1 history, known for his aggressive racing style and adaptability.",
+    "debut": "Alonso made his Formula 1 debut at the 2001 Australian Grand Prix with Minardi.",
+    "teams": "Minardi (2001), Renault (2003–2006, 2008–2009), McLaren (2007, 2015–2018), Ferrari (2010–2014), Alpine (2021–2022), Aston Martin (2023–present).",
+    "teammates": "Jarno Trulli, Giancarlo Fisichella, Lewis Hamilton, Felipe Massa, Jenson Button, Esteban Ocon, Lance Stroll, George Russell (2026).",
+    "careerAchievements": "Alonso is a two‑time world champion (2005, 2006) with Renault. He has over 30 race wins and 100+ podiums.",
+    "records": "Youngest double world champion at the time (2006).",
+    "currentTeam": "In 2026, Alonso races for Aston Martin alongside George Russell."
+  },
+  "piastri": {
+    "profile": "Oscar Piastri was born on 6 April 2001 in Melbourne, Australia. He rose through the ranks by winning the Formula 3 and Formula 2 championships back‑to‑back.",
+    "debut": "Piastri debuted at the 2023 Bahrain Grand Prix with McLaren.",
+    "teams": "McLaren (2023–present).",
+    "teammates": "Lando Norris.",
+    "careerAchievements": "Piastri quickly impressed with podium finishes in his rookie season, establishing himself as one of the brightest young talents.",
+    "records": "One of few drivers to win F3 and F2 consecutively.",
+    "currentTeam": "In 2026, Piastri races for McLaren alongside Lando Norris."
+  },
+  "albon": {
+    "profile": "Alexander Albon Ansusinha was born on 23 March 1996 in London, England, with Thai heritage. He progressed through junior categories before reaching F1.",
+    "debut": "Albon debuted at the 2019 Australian Grand Prix with Toro Rosso.",
+    "teams": "Toro Rosso (2019), Red Bull Racing (2019–2020), Williams (2022–2025), Sauber/Audi (2026–present).",
+    "teammates": "Daniil Kvyat, Max Verstappen, Nicholas Latifi, Logan Sargeant.",
+    "careerAchievements": "Albon has secured podium finishes and is known for his resilience after returning to F1 in 2022.",
+    "records": "First Thai driver to score an F1 podium.",
+    "currentTeam": "In 2026, Albon races for Sauber/Audi."
+  },
+  "arvid_lindblad": {
+    "profile": "Arvid Lindblad was born on 8 August 2007 in England. He is one of the youngest drivers to enter Formula 1, rising rapidly through karting and junior series.",
+    "debut": "Lindblad made his Formula 1 debut in 2026 with Red Bull Racing.",
+    "teams": "Red Bull Racing (2026–present).",
+    "teammates": "Max Verstappen.",
+    "careerAchievements": "Still early in his career, Lindblad is regarded as a future star with strong junior results.",
+    "records": "Among the youngest drivers to debut in Formula 1.",
+    "currentTeam": "In 2026, Lindblad races for Red Bull Racing alongside Max Verstappen."
+  },
+  "sainz": {
+    "profile": "Carlos Sainz Vázquez de Castro was born on 1 September 1994 in Madrid, Spain. He is the son of rally legend Carlos Sainz Sr.",
+    "debut": "Sainz debuted at the 2015 Australian Grand Prix with Toro Rosso.",
+    "teams": "Toro Rosso (2015–2017), Renault (2017–2018), McLaren (2019–2020), Ferrari (2021–2025), Audi (2026–present).",
+    "teammates": "Max Verstappen, Daniil Kvyat, Nico Hülkenberg, Lando Norris, Charles Leclerc.",
+    "careerAchievements": "Sainz has multiple race wins and podiums, known for his consistency and adaptability.",
+    "records": "First Spanish driver since Alonso to win a Grand Prix.",
+    "currentTeam": "In 2026, Sainz races for Audi."
+  },
+  "ocon": {
+    "profile": "Esteban Ocon was born on 17 September 1996 in Évreux, France. He progressed through karting and junior categories, supported by Mercedes early in his career.",
+    "debut": "Ocon made his Formula 1 debut at the 2016 Belgian Grand Prix with Manor.",
+    "teams": "Manor (2016), Force India/Racing Point (2017–2018), Renault/Alpine (2020–2023), Haas (2024–present).",
+    "teammates": "Pascal Wehrlein, Sergio Pérez, Fernando Alonso, Pierre Gasly.",
+    "careerAchievements": "Ocon claimed his maiden F1 victory at the 2021 Hungarian Grand Prix and has multiple podium finishes.",
+    "records": "One of the few French drivers to win a Grand Prix in the modern era.",
+    "currentTeam": "In 2026, Ocon races for Haas."
+  },
+  "colapinto": {
+    "profile": "Franco Colapinto was born on 27 May 2003 in Pilar, Argentina. He rose through Formula 3 and Formula 2 before reaching Formula 1.",
+    "debut": "Colapinto made his Formula 1 debut in 2026 with Williams.",
+    "teams": "Williams (2026–present).",
+    "teammates": "Logan Sargeant.",
+    "careerAchievements": "Colapinto is at the start of his F1 career, but his junior record includes race wins and consistent performances.",
+    "records": "One of the few Argentine drivers to compete in Formula 1.",
+    "currentTeam": "In 2026, Colapinto races for Williams."
+  },
+  "bortoleto": {
+    "profile": "Gabriel Bortoleto was born on 14 October 2004 in São Paulo, Brazil. He won the FIA Formula 3 Championship before progressing to Formula 2 and then Formula 1.",
+    "debut": "Bortoleto debuted in Formula 1 in 2026 with Sauber/Audi.",
+    "teams": "Sauber/Audi (2026–present).",
+    "teammates": "Alexander Albon.",
+    "careerAchievements": "Bortoleto is regarded as one of Brazil’s brightest young talents, with strong junior results.",
+    "records": "First Brazilian driver to debut in F1 since Felipe Nasr.",
+    "currentTeam": "In 2026, Bortoleto races for Sauber/Audi."
+  },
+  "hadjar": {
+    "profile": "Isack Hadjar was born on 28 September 2004 in Paris, France. He progressed through Red Bull’s junior program, excelling in Formula 3 and Formula 2.",
+    "debut": "Hadjar made his Formula 1 debut in 2026 with AlphaTauri/Red Bull’s sister team.",
+    "teams": "AlphaTauri (2026–present).",
+    "teammates": "Ayumu Iwasa.",
+    "careerAchievements": "Hadjar is at the beginning of his F1 career, but his junior record includes multiple wins.",
+    "records": "Part of the new wave of French drivers in F1.",
+    "currentTeam": "In 2026, Hadjar races for AlphaTauri."
+  },
+  "antonelli": {
+    "profile": "Andrea Kimi Antonelli was born on 25 August 2006 in Bologna, Italy. He is a Mercedes junior driver who dominated karting and junior categories.",
+    "debut": "Antonelli made his Formula 1 debut in 2026 with Mercedes.",
+    "teams": "Mercedes (2026–present).",
+    "teammates": "Mick Schumacher (reserve), various Mercedes drivers.",
+    "careerAchievements": "Antonelli is considered one of Italy’s most promising young drivers, with multiple junior titles.",
+    "records": "Debuted in F1 as a teenager, one of the youngest ever.",
+    "currentTeam": "In 2026, Antonelli races for Mercedes."
+  },
+  "stroll": {
+    "profile": "Lance Stroll was born on 29 October 1998 in Montreal, Canada. He is the son of businessman Lawrence Stroll and has been racing in Formula 1 since 2017.",
+    "debut": "Stroll made his Formula 1 debut at the 2017 Australian Grand Prix with Williams.",
+    "teams": "Williams (2017–2018), Racing Point/Aston Martin (2019–present).",
+    "teammates": "Felipe Massa, Sergio Pérez, Sebastian Vettel, Fernando Alonso.",
+    "careerAchievements": "Stroll has multiple podium finishes, including a memorable third place at the 2017 Azerbaijan GP and a pole position at the 2020 Turkish GP.",
+    "records": "Youngest rookie to start on the front row (2017).",
+    "currentTeam": "In 2026, Stroll races for Aston Martin."
+  },
+  "lawson": {
+    "profile": "Liam Lawson was born on 11 February 2002 in Hastings, New Zealand. He is part of the Red Bull junior program and impressed in Formula 2 and Super Formula.",
+    "debut": "Lawson made his Formula 1 debut in 2023 as a substitute for AlphaTauri.",
+    "teams": "AlphaTauri (2023–2025), Red Bull’s sister team (2026–present).",
+    "teammates": "Yuki Tsunoda, Isack Hadjar.",
+    "careerAchievements": "Lawson scored points in his early substitute appearances and earned a full‑time seat in 2026.",
+    "records": "One of the few New Zealand drivers in modern F1.",
+    "currentTeam": "In 2026, Lawson races for AlphaTauri."
+  },
+  "hulkenberg": {
+    "profile": "Nico Hülkenberg was born on 19 August 1987 in Emmerich am Rhein, Germany. He is known for his consistency and long career in Formula 1.",
+    "debut": "Hülkenberg debuted at the 2010 Bahrain Grand Prix with Williams.",
+    "teams": "Williams (2010), Force India (2012–2016), Renault (2017–2019), Haas (2023–present).",
+    "teammates": "Rubens Barrichello, Paul di Resta, Sergio Pérez, Kevin Magnussen.",
+    "careerAchievements": "Hülkenberg has numerous points finishes and is respected for his racecraft, though he is famously yet to score a podium.",
+    "records": "Holds the record for most starts without a podium.",
+    "currentTeam": "In 2026, Hülkenberg races for Haas."
+  },
+  "bearman": {
+    "profile": "Oliver Bearman was born on 8 May 2005 in Chelmsford, England. He rose through Ferrari’s junior academy and impressed in Formula 2.",
+    "debut": "Bearman made his Formula 1 debut in 2026 with Haas.",
+    "teams": "Haas (2026–present).",
+    "teammates": "Nico Hülkenberg.",
+    "careerAchievements": "Bearman is at the start of his F1 career, but his junior record includes multiple wins in F2.",
+    "records": "One of the youngest British drivers to debut in F1.",
+    "currentTeam": "In 2026, Bearman races for Haas."
+  },
+  "gasly": {
+    "profile": "Pierre Gasly was born on 7 February 1996 in Rouen, France. He progressed through Red Bull’s junior program and has raced in F1 since 2017.",
+    "debut": "Gasly debuted at the 2017 Malaysian Grand Prix with Toro Rosso.",
+    "teams": "Toro Rosso/AlphaTauri (2017–2022), Alpine (2023–present).",
+    "teammates": "Brendon Hartley, Daniil Kvyat, Yuki Tsunoda, Esteban Ocon.",
+    "careerAchievements": "Gasly won the 2020 Italian Grand Prix at Monza and has multiple podium finishes.",
+    "records": "First French driver to win a Grand Prix since 1996.",
+    "currentTeam": "In 2026, Gasly races for Alpine."
+  },
+  "perez": {
+    "profile": "Sergio Pérez Mendoza was born on 26 January 1990 in Guadalajara, Mexico. He is nicknamed 'Checo' and is one of the most successful Mexican drivers in Formula 1 history.",
+    "debut": "Pérez made his Formula 1 debut at the 2011 Australian Grand Prix with Sauber.",
+    "teams": "Sauber (2011–2012), McLaren (2013), Force India/Racing Point (2014–2020), Red Bull Racing (2021–present).",
+    "teammates": "Kamui Kobayashi, Jenson Button, Nico Hülkenberg, Esteban Ocon, Lance Stroll, Max Verstappen.",
+    "careerAchievements": "Pérez has multiple race wins, including a famous victory at the 2020 Sakhir Grand Prix. He has also been instrumental in Red Bull’s constructors’ success alongside Verstappen.",
+    "records": "First Mexican driver to win a Grand Prix since Pedro Rodríguez in 1970.",
+    "currentTeam": "In 2026, Pérez races for Red Bull Racing alongside Max Verstappen."
+  },
+  "bottas": {
+    "profile": "Valtteri Bottas was born on 28 August 1989 in Nastola, Finland. He is known for his calm demeanor and consistency, having raced in Formula 1 since 2013.",
+    "debut": "Bottas made his Formula 1 debut at the 2013 Australian Grand Prix with Williams.",
+    "teams": "Williams (2013–2016), Mercedes (2017–2021), Alfa Romeo/Sauber (2022–2025), Audi (2026–present).",
+    "teammates": "Past teammates include Felipe Massa, Lewis Hamilton, Zhou Guanyu, Carlos Sainz.",
+    "careerAchievements": "Bottas has 10+ race wins and numerous podiums, contributing to Mercedes’ dominance during his tenure.",
+    "records": "Known for his strong qualifying performances and multiple fastest laps.",
+    "currentTeam": "In 2026, Bottas races for Audi alongside Carlos Sainz."
+  }
+}

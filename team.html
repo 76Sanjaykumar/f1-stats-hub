@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg">
+            F1 VisionX
+        </div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/drivers.html">Drivers</a>
+            <a href="/teams.html">Teams</a>
+            <a href="/circuit.html">Circuits</a>
+            <a href="/compare.html">Compare</a>
+            <a href="/predictions.html">Prediction</a>
+            <a href="/history.html">History</a>
+
+        </div>
+    </div>
+</header>
+
+<div class="driver-container2">
+
+    <!-- Team Profile Section -->
+    <div class="driver-top">
+        <a id="prevTeam" class="nav-arrow left-arrow">&lt;</a>
+        <img id="teamLogo" class="driver-img">
+        <a id="nextTeam" class="nav-arrow right-arrow">&gt;</a>
+        <h1 id="teamName"></h1>
+    </div>
+
+    <div class="driver-info">
+        <div>
+            <p><b>Base:</b> <span id="teamBase"></span></p>
+            <p><b>Founded:</b> <span id="teamFounded"></span></p>
+        </div>
+
+        <div>
+            <p><b>Principal:</b> <span id="teamPrincipal"></span></p>
+            <p><b>Engine:</b> <span id="teamEngine"></span></p>
+        </div>
+
+        <div>
+            <p><b>Current Drivers:</b> <span id="teamDrivers"></span></p>
+        </div>
+    </div>
+
+    <!-- Career Statistics -->
+    <h2 class="section-title">Career Statistics</h2>
+    <div class="season-box">
+        <div class="season-grid">
+            <div class="season-item"><span>Races Entered</span><h3 id="teamRaces"></h3></div>
+            <div class="season-item"><span>Wins</span><h3 id="teamWins"></h3></div>
+            <div class="season-item"><span>Podiums</span><h3 id="teamPodiums"></h3></div>
+            <div class="season-item"><span>Poles</span><h3 id="teamPoles"></h3></div>
+            <div class="season-item"><span>Fastest Laps</span><h3 id="teamFastest"></h3></div>
+            <div class="season-item"><span>Constructors’ Championships</span><h3 id="teamChampionships"></h3></div>
+        </div>
+    </div>
+
+    <!-- Current Season Statistics -->
+    <h2 class="section-title">2026 Season Statistics</h2>
+    <div class="season-box">
+        <div class="season-grid">
+            <div class="season-item"><span>Races</span><h3 id="seasonTeamRaces"></h3></div>
+            <div class="season-item"><span>Wins</span><h3 id="seasonTeamWins"></h3></div>
+            <div class="season-item"><span>Podiums</span><h3 id="seasonTeamPodiums"></h3></div>
+            <div class="season-item"><span>Poles</span><h3 id="seasonTeamPoles"></h3></div>
+            <div class="season-item"><span>Points</span><h3 id="seasonTeamPoints"></h3></div>
+        </div>
+    </div>
+
+    <!-- Career Highlights -->
+    <h2 class="section-title">Career Highlights</h2>
+    <div class="chart-box chart-flex">
+        <div class="chart-text">
+            <p><b>Championship Years:</b> <span id="teamChampYears"></span></p>
+            <p><b>Legendary Drivers:</b> <span id="teamLegends"></span></p>
+            <p><b>Historic Wins:</b> <span id="teamHistoricWins"></span></p>
+        </div>
+        <div class="chart-canvas">
+            <canvas id="teamCareerChart"></canvas>
+        </div>
+    </div>
+
+    <!-- About -->
+    <h2 class="section-title">Team Details</h2>
+    <div class="about-box">
+        <h2>Team Information</h2>
+        <h3>History</h3>
+        <p id="teamHistory"></p>
+
+        <h3>Achievements</h3>
+        <p id="teamAchievements"></p>
+
+        <h3>Records</h3>
+        <p id="teamRecords"></p>
+
+        <h3>Current Status (2026)</h3>
+        <p id="teamCurrentStatus"></p>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <h3>© F1 VisionX</h3>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="team.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1661 @@
+{
+  "ferrari": {
+    "1950": {
+      "seasonTeamRaces": 15,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 11,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 21
+    },
+    "1951": {
+      "seasonTeamRaces": 33,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 86
+    },
+    "1952": {
+      "seasonTeamRaces": 49,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 34,
+      "seasonTeamPoles": 7,
+      "seasonTeamPoints": 120.5
+    },
+    "1953": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 7,
+      "seasonTeamPoints": 122.5
+    },
+    "1954": {
+      "seasonTeamRaces": 47,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 36,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 80.28
+    },
+    "1955": {
+      "seasonTeamRaces": 31,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 18,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 33.99
+    },
+    "1956": {
+      "seasonTeamRaces": 43,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 34,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 82
+    },
+    "1957": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 48
+    },
+    "1958": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 93
+    },
+    "1959": {
+      "seasonTeamRaces": 29,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 67
+    },
+    "1960": {
+      "seasonTeamRaces": 25,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 11,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 43
+    },
+    "1961": {
+      "seasonTeamRaces": 27,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 6,
+      "seasonTeamPoints": 99
+    },
+    "1962": {
+      "seasonTeamRaces": 21,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 11,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 30
+    },
+    "1963": {
+      "seasonTeamRaces": 20,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 15,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 27
+    },
+    "1964": {
+      "seasonTeamRaces": 22,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 64
+    },
+    "1965": {
+      "seasonTeamRaces": 23,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 32
+    },
+    "1966": {
+      "seasonTeamRaces": 16,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 14,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 42
+    },
+    "1967": {
+      "seasonTeamRaces": 16,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 23
+    },
+    "1968": {
+      "seasonTeamRaces": 24,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 37
+    },
+    "1969": {
+      "seasonTeamRaces": 11,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 7
+    },
+    "1970": {
+      "seasonTeamRaces": 25,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 5,
+      "seasonTeamPoints": 76
+    },
+    "1971": {
+      "seasonTeamRaces": 28,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 44
+    },
+    "1972": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 16,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 47
+    },
+    "1973": {
+      "seasonTeamRaces": 19,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 5,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 14
+    },
+    "1974": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 10,
+      "seasonTeamPoints": 90
+    },
+    "1975": {
+      "seasonTeamRaces": 28,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 9,
+      "seasonTeamPoints": 89.5
+    },
+    "1976": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 99
+    },
+    "1977": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 24,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 114
+    },
+    "1978": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 65
+    },
+    "1979": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 18,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 113
+    },
+    "1980": {
+      "seasonTeamRaces": 28,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 11,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 8
+    },
+    "1981": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 34
+    },
+    "1982": {
+      "seasonTeamRaces": 27,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 74
+    },
+    "1983": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 89
+    },
+    "1984": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 20,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 57.5
+    },
+    "1985": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 82
+    },
+    "1986": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 20,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 37
+    },
+    "1987": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 53
+    },
+    "1988": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 65
+    },
+    "1989": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 30,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 59
+    },
+    "1990": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 110
+    },
+    "1991": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 55.5
+    },
+    "1992": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 21
+    },
+    "1993": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 28
+    },
+    "1994": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 71
+    },
+    "1995": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 73
+    },
+    "1996": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 70
+    },
+    "1997": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 102
+    },
+    "1998": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 133
+    },
+    "1999": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 128
+    },
+    "2000": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 10,
+      "seasonTeamPodiums": 29,
+      "seasonTeamPoles": 10,
+      "seasonTeamPoints": 170
+    },
+    "2001": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 29,
+      "seasonTeamPoles": 11,
+      "seasonTeamPoints": 179
+    },
+    "2002": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 15,
+      "seasonTeamPodiums": 32,
+      "seasonTeamPoles": 10,
+      "seasonTeamPoints": 221
+    },
+    "2003": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 8,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 158
+    },
+    "2004": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 15,
+      "seasonTeamPodiums": 31,
+      "seasonTeamPoles": 12,
+      "seasonTeamPoints": 262
+    },
+    "2005": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 100
+    },
+    "2006": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 7,
+      "seasonTeamPoints": 201
+    },
+    "2007": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 26,
+      "seasonTeamPoles": 9,
+      "seasonTeamPoints": 204
+    },
+    "2008": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 8,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 172
+    },
+    "2009": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 11,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 70
+    },
+    "2010": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 396
+    },
+    "2011": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 14,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 375
+    },
+    "2012": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 18,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 400
+    },
+    "2013": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 354
+    },
+    "2014": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 5,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 216
+    },
+    "2015": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 428
+    },
+    "2016": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 398
+    },
+    "2017": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 5,
+      "seasonTeamPoints": 522
+    },
+    "2018": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 29,
+      "seasonTeamPoles": 6,
+      "seasonTeamPoints": 571
+    },
+    "2019": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 9,
+      "seasonTeamPoints": 504
+    },
+    "2020": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 131
+    },
+    "2021": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 7,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 322.5
+    },
+    "2022": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 29,
+      "seasonTeamPoles": 12,
+      "seasonTeamPoints": 519
+    },
+    "2023": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 16,
+      "seasonTeamPoles": 7,
+      "seasonTeamPoints": 363
+    },
+    "2024": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 595
+    },
+    "2025": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 7,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 360
+    },
+    "2026": {
+      "seasonTeamRaces": 6,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 3,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 77
+    }
+  },
+  "mercedes": {
+    "1954": {
+      "seasonTeamRaces": 18,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 60.14
+    },
+    "1955": {
+      "seasonTeamRaces": 24,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 79
+    },
+    "2010": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 214
+    },
+    "2011": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 7,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 165
+    },
+    "2012": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 142
+    },
+    "2013": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 12,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 360
+    },
+    "2014": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 16,
+      "seasonTeamPodiums": 36,
+      "seasonTeamPoles": 18,
+      "seasonTeamPoints": 701
+    },
+    "2015": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 16,
+      "seasonTeamPodiums": 34,
+      "seasonTeamPoles": 18,
+      "seasonTeamPoints": 703
+    },
+    "2016": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 19,
+      "seasonTeamPodiums": 36,
+      "seasonTeamPoles": 20,
+      "seasonTeamPoints": 765
+    },
+    "2017": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 12,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 15,
+      "seasonTeamPoints": 668
+    },
+    "2018": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 11,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 13,
+      "seasonTeamPoints": 655
+    },
+    "2019": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 15,
+      "seasonTeamPodiums": 34,
+      "seasonTeamPoles": 10,
+      "seasonTeamPoints": 739
+    },
+    "2020": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 13,
+      "seasonTeamPodiums": 26,
+      "seasonTeamPoles": 15,
+      "seasonTeamPoints": 573
+    },
+    "2021": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 33,
+      "seasonTeamPoles": 9,
+      "seasonTeamPoints": 604.5
+    },
+    "2022": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 495
+    },
+    "2023": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 374
+    },
+    "2024": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 433
+    },
+    "2025": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 12,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 424
+    },
+    "2026": {
+      "seasonTeamRaces": 6,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 5,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 123
+    }
+  },
+  "aston_martin": {
+    "1959": {
+      "seasonTeamRaces": 8,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 4,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 0
+    },
+    "1960": {
+      "seasonTeamRaces": 3,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 2,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 0
+    },
+    "2021": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 7,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 77
+    },
+    "2022": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 4,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 55
+    },
+    "2023": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 14,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 266
+    },
+    "2024": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 94
+    },
+    "2025": {
+      "seasonTeamRaces": 47,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 80
+    },
+    "2026": {
+      "seasonTeamRaces": 6,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 0
+    }
+  },
+  "mclaren": {
+    "1968": {
+      "seasonTeamRaces": 2,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 1,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 0
+    },
+    "1971": {
+      "seasonTeamRaces": 27,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 15,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 13
+    },
+    "1972": {
+      "seasonTeamRaces": 25,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 14,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 66
+    },
+    "1973": {
+      "seasonTeamRaces": 35,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 16,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 68
+    },
+    "1974": {
+      "seasonTeamRaces": 46,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 87
+    },
+    "1975": {
+      "seasonTeamRaces": 29,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 65
+    },
+    "1976": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 20,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 88
+    },
+    "1977": {
+      "seasonTeamRaces": 52,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 32,
+      "seasonTeamPoles": 6,
+      "seasonTeamPoints": 65
+    },
+    "1978": {
+      "seasonTeamRaces": 55,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 31,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 16
+    },
+    "1979": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 16,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 15
+    },
+    "1980": {
+      "seasonTeamRaces": 28,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 15,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 11
+    },
+    "1981": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 18,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 28
+    },
+    "1982": {
+      "seasonTeamRaces": 29,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 69
+    },
+    "1983": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 34
+    },
+    "1984": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 12,
+      "seasonTeamPodiums": 29,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 143.5
+    },
+    "1985": {
+      "seasonTeamRaces": 31,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 90
+    },
+    "1986": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 96
+    },
+    "1987": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 76
+    },
+    "1988": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 15,
+      "seasonTeamPodiums": 29,
+      "seasonTeamPoles": 15,
+      "seasonTeamPoints": 199
+    },
+    "1989": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 10,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 15,
+      "seasonTeamPoints": 141
+    },
+    "1990": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 12,
+      "seasonTeamPoints": 121
+    },
+    "1991": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 8,
+      "seasonTeamPodiums": 26,
+      "seasonTeamPoles": 10,
+      "seasonTeamPoints": 139
+    },
+    "1992": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 99
+    },
+    "1993": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 84
+    },
+    "1994": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 42
+    },
+    "1995": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 18,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 30
+    },
+    "1996": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 16,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 49
+    },
+    "1997": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 63
+    },
+    "1998": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 12,
+      "seasonTeamPoints": 156
+    },
+    "1999": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 11,
+      "seasonTeamPoints": 124
+    },
+    "2000": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 7,
+      "seasonTeamPoints": 162
+    },
+    "2001": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 24,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 102
+    },
+    "2002": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 24,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 65
+    },
+    "2003": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 142
+    },
+    "2004": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 16,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 69
+    },
+    "2005": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 10,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 7,
+      "seasonTeamPoints": 182
+    },
+    "2006": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 110
+    },
+    "2007": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 8,
+      "seasonTeamPodiums": 26,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 218
+    },
+    "2008": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 151
+    },
+    "2009": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 71
+    },
+    "2010": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 454
+    },
+    "2011": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 497
+    },
+    "2012": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 20,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 378
+    },
+    "2013": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 122
+    },
+    "2014": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 4,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 181
+    },
+    "2015": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 14,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 27
+    },
+    "2016": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 76
+    },
+    "2017": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 15,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 30
+    },
+    "2018": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 62
+    },
+    "2019": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 145
+    },
+    "2020": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 6,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 202
+    },
+    "2021": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 7,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 274
+    },
+    "2022": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 6,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 150
+    },
+    "2023": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 266
+    },
+    "2024": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 609
+    },
+    "2025": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 14,
+      "seasonTeamPodiums": 34,
+      "seasonTeamPoles": 13,
+      "seasonTeamPoints": 775
+    },
+    "2026": {
+      "seasonTeamRaces": 6,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 1,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 38
+    }
+  },
+  "williams": {
+    "1975": {
+      "seasonTeamRaces": 27,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 6
+    },
+    "1976": {
+      "seasonTeamRaces": 2,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 1,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 0
+    },
+    "1978": {
+      "seasonTeamRaces": 16,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 11
+    },
+    "1979": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 75
+    },
+    "1980": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 30,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 120
+    },
+    "1981": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 95
+    },
+    "1982": {
+      "seasonTeamRaces": 30,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 58
+    },
+    "1983": {
+      "seasonTeamRaces": 31,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 38
+    },
+    "1984": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 23,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 25.5
+    },
+    "1985": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 3,
+      "seasonTeamPoints": 71
+    },
+    "1986": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 141
+    },
+    "1987": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 26,
+      "seasonTeamPoles": 12,
+      "seasonTeamPoints": 137
+    },
+    "1988": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 20
+    },
+    "1989": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 22,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 77
+    },
+    "1990": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 14,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 57
+    },
+    "1991": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 6,
+      "seasonTeamPoints": 125
+    },
+    "1992": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 10,
+      "seasonTeamPodiums": 30,
+      "seasonTeamPoles": 15,
+      "seasonTeamPoints": 164
+    },
+    "1993": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 10,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 15,
+      "seasonTeamPoints": 168
+    },
+    "1994": {
+      "seasonTeamRaces": 31,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 24,
+      "seasonTeamPoles": 6,
+      "seasonTeamPoints": 118
+    },
+    "1995": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 5,
+      "seasonTeamPodiums": 32,
+      "seasonTeamPoles": 12,
+      "seasonTeamPoints": 118
+    },
+    "1996": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 12,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 12,
+      "seasonTeamPoints": 175
+    },
+    "1997": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 8,
+      "seasonTeamPodiums": 26,
+      "seasonTeamPoles": 11,
+      "seasonTeamPoints": 123
+    },
+    "1998": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 10,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 38
+    },
+    "1999": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 35
+    },
+    "2000": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 16,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 36
+    },
+    "2001": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 27,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 80
+    },
+    "2002": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 7,
+      "seasonTeamPoints": 92
+    },
+    "2003": {
+      "seasonTeamRaces": 32,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 4,
+      "seasonTeamPoints": 144
+    },
+    "2004": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 14,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 88
+    },
+    "2005": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 66
+    },
+    "2006": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 20,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 11
+    },
+    "2007": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 33
+    },
+    "2008": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 6,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 26
+    },
+    "2009": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 5,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 34.5
+    },
+    "2010": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 6,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 69
+    },
+    "2011": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 5
+    },
+    "2012": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 1,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 76
+    },
+    "2013": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 5,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 5
+    },
+    "2014": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 320
+    },
+    "2015": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 257
+    },
+    "2016": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 6,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 138
+    },
+    "2017": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 83
+    },
+    "2018": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 5,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 7
+    },
+    "2019": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 4,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 1
+    },
+    "2020": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 7,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 0
+    },
+    "2021": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 23
+    },
+    "2022": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 8
+    },
+    "2023": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 26
+    },
+    "2024": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 17
+    },
+    "2025": {
+      "seasonTeamRaces": 24,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 2,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 54
+    },
+    "2026": {
+      "seasonTeamRaces": 6,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 2
+    }
+  },
+  "red_bull": {
+    "2005": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 11,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 34
+    },
+    "2006": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 13,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 16
+    },
+    "2007": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 15,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 24
+    },
+    "2008": {
+      "seasonTeamRaces": 36,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 9,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 29
+    },
+    "2009": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 6,
+      "seasonTeamPodiums": 21,
+      "seasonTeamPoles": 5,
+      "seasonTeamPoints": 153.5
+    },
+    "2010": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 15,
+      "seasonTeamPoints": 498
+    },
+    "2011": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 12,
+      "seasonTeamPodiums": 29,
+      "seasonTeamPoles": 18,
+      "seasonTeamPoints": 650
+    },
+    "2012": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 7,
+      "seasonTeamPodiums": 17,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 460
+    },
+    "2013": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 13,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 11,
+      "seasonTeamPoints": 596
+    },
+    "2014": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 18,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 405
+    },
+    "2015": {
+      "seasonTeamRaces": 38,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 8,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 187
+    },
+    "2016": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 468
+    },
+    "2017": {
+      "seasonTeamRaces": 40,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 26,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 368
+    },
+    "2018": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 4,
+      "seasonTeamPodiums": 25,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 419
+    },
+    "2019": {
+      "seasonTeamRaces": 42,
+      "seasonTeamWins": 3,
+      "seasonTeamPodiums": 12,
+      "seasonTeamPoles": 2,
+      "seasonTeamPoints": 417
+    },
+    "2020": {
+      "seasonTeamRaces": 34,
+      "seasonTeamWins": 2,
+      "seasonTeamPodiums": 19,
+      "seasonTeamPoles": 1,
+      "seasonTeamPoints": 319
+    },
+    "2021": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 11,
+      "seasonTeamPodiums": 28,
+      "seasonTeamPoles": 10,
+      "seasonTeamPoints": 578.5
+    },
+    "2022": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 17,
+      "seasonTeamPodiums": 31,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 724
+    },
+    "2023": {
+      "seasonTeamRaces": 44,
+      "seasonTeamWins": 21,
+      "seasonTeamPodiums": 32,
+      "seasonTeamPoles": 14,
+      "seasonTeamPoints": 790
+    },
+    "2024": {
+      "seasonTeamRaces": 48,
+      "seasonTeamWins": 9,
+      "seasonTeamPodiums": 18,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 537
+    },
+    "2025": {
+      "seasonTeamRaces": 26,
+      "seasonTeamWins": 8,
+      "seasonTeamPodiums": 15,
+      "seasonTeamPoles": 8,
+      "seasonTeamPoints": 389
+    },
+    "2026": {
+      "seasonTeamRaces": 6,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 16
+    }
+  },
+  "audi": {
+    "2026": {
+      "seasonTeamRaces": 6,
+      "seasonTeamWins": 0,
+      "seasonTeamPodiums": 0,
+      "seasonTeamPoles": 0,
+      "seasonTeamPoints": 2
+    }
+  }
+}
